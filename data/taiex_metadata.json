@@ -4,13 +4,13 @@
   "update_mode": "incremental",
   "fetched_start_date": "2026-11-22",
   "existing_rows": 7209,
-  "fetched_rows": 8,
-  "added_rows": 0,
+  "fetched_rows": 9,
+  "added_rows": 1,
   "revised_rows": 1,
   "changed": true,
-  "rows": 7209,
+  "rows": 7210,
   "first_date": "1997-07-02",
-  "latest_date": "2026-12-02",
-  "updated_at_utc": "2026-12-02T11:41:23+00:00",
+  "latest_date": "2026-12-03",
+  "updated_at_utc": "2026-12-03T10:01:27+00:00",
   "note": "Historical data only. Intraday/live index value is not included. Updates fetch only the recent missing/revisable range and merge by date."
 }
